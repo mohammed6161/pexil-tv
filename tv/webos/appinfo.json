@@ -1,0 +1,14 @@
+{
+  "id": "tv.pexil.t1",
+  "version": "1.0.0",
+  "vendor": "Pexil Panel TV",
+  "type": "web",
+  "main": "index.html",
+  "title": "Pexil Panel TV",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgImage": "splash.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": false,
+  "iconColor": "#e50914"
+}
